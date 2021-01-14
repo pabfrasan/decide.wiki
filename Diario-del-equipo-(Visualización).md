@@ -181,12 +181,13 @@
   <dd>Una hora y veinte minutos (12:00 - 13:20)</dd>
   <dt>Asistentes:</dt>
   <ul>
-    <li>Franco Sánchez, Pablo</li>
+    <li>Correa López, Florentina</li>
+    <li>Granja Naranjo, Javier</li>
+    <li>Coza Mateos, Pedro</li>
+    <li>Aguilar Alhama, Andrés</li>
     <li>García Villalobos, Abraham</li>
     <li>Guerrero Romero, Martín Arturo</li>
-    <li>Gutiérrez Prieto, Gabriel</li>
     <li>Lopez, Thibaut</li>
-    <li>Soto Ponce, David</li>
   </ul>
   <dt>Decisiones tomadas:</dt>
   <ul>
@@ -209,10 +210,9 @@
   <dd>Cincuenta minutos (11:00 - 11:50)</dd>
   <dt>Asistentes:</dt>
   <ul>
+    <li>Granja Naranjo, Javier</li>
+    <li>Coza Mateos, Pedro</li>
     <li>Franco Sánchez, Pablo</li>
-    <li>García Villalobos, Abraham</li>
-    <li>Guerrero Romero, Martín Arturo</li>
-    <li>Gutiérrez Prieto, Gabriel</li>
     <li>Lopez, Thibaut</li>
     <li>Soto Ponce, David</li>
   </ul>
