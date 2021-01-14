@@ -1,1 +1,1 @@
-¡Bienvenido a el repositorio del grupo Pícaro!
+¡Bienvenido al repositorio del grupo Pícaro!
