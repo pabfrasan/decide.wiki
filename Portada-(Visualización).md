@@ -16,4 +16,4 @@
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/pabfrasan/decide)
 * [Sistema desplegado](https://picaro-decide.herokuapp.com/admin/)
-* [Repositorio de OneDrive](https://uses0-my.sharepoint.com/:f:/g/personal/marguerom1_alum_us_es/ElA4RSxMBapKgKCt4ORk7AwBzZ0CFY3Cnbxa1-vPltaTNQ?e=5Y2EVo)
+* [Repositorio de documentación en OneDrive](https://uses0-my.sharepoint.com/:f:/g/personal/marguerom1_alum_us_es/ElA4RSxMBapKgKCt4ORk7AwBzZ0CFY3Cnbxa1-vPltaTNQ?e=5Y2EVo)
