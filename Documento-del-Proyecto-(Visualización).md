@@ -102,10 +102,22 @@ Ejemplo de resolución de una incidencia:
 
 Enlace de esta incidencia: [Incidencia 108](https://github.com/pabfrasan/decide/issues/108)
 
-Este incidencia fue descubierta por Pedro Coza, el cual abrió la incidencia asignando el label “Incidencia intergrupal”, se puede comprobar que tanto el título como la descripción de la incidencia cumplen con los requisitos establecidos en el protocolo, incluso Pedro incluyo en la descripción alguna posible solución para esta incidencia, Pedro en este caso le asignó la inci-dencia a Martín Arturo Guerrero Romero, ya que aunque el conflicto se debía a que un archivo daba conflicto, este conflicto se producía por un commit realizado por Martín. Martín al ver la incidencia, aunque la descripción le ayudo a entender lo que pasaba, le pidió una información más descriptiva a Pedro vía WhatsApp, tras darle por esta vía toda la información que necesitaba, Martín soluciono lo errores y subió la solución en forma de commit, el cual adjunto en la descripción de la incidencia, y avisó a Pedro de que la incidencia ya había sido solucionada, moviendo esta a la columna Done. Pedro en este caso, es el encargado de verificar que la solución de la incidencia funciona correctamente, este miembro lo hace, y al revisar que está bien solucionada la incidencia, cierra el issue correspondiente a la incidencia.
+Este incidencia fue descubierta por Pedro Coza, el cual abrió la incidencia asignando el label “Incidencia intergrupal”, se puede comprobar que tanto el título como la descripción de la incidencia cumplen con los requisitos establecidos en el protocolo, incluso Pedro incluyo en la descripción alguna posible solución para esta incidencia, Pedro en este caso le asignó la incidencia a Martín Arturo Guerrero Romero, ya que aunque el conflicto se debía a que un archivo daba conflicto, este conflicto se producía por un commit realizado por Martín. Martín al ver la incidencia, aunque la descripción le ayudo a entender lo que pasaba, le pidió una información más descriptiva a Pedro vía WhatsApp, tras darle por esta vía toda la información que necesitaba, Martín soluciono lo errores y subió la solución en forma de commit, el cual adjunto en la descripción de la incidencia, y avisó a Pedro de que la incidencia ya había sido solucionada, moviendo esta a la columna Done. Pedro en este caso, es el encargado de verificar que la solución de la incidencia funciona correctamente, este miembro lo hace, y al revisar que está bien solucionada la incidencia, cierra el issue correspondiente a la incidencia.
 
 ### 6. Gestión del código fuente
 ### 7. Gestión de la construcción e integración continua
 ### 8. Gestión de liberaciones, despliegue y entregas
 ### 9. Ejercicio de propuesta de cambio
 ### 10. Conclusiones y trabajo futuro
+Tras la finalización del proyecto, el equipo de pícaro-visualización considera que no han sido sencillas las gestiones necesarias para la correcta realización del proyecto respecto al conjunto de grupos implicados. Los principales puntos de mejora son:
+
+* Nos ha faltado organización respecto a plazos de entrega, tanto dentro del grupo como entre los distintos grupos, entorpeciendo esto la eficiencia del trabajo.
+* Debido a una relajación inicial, la carga en los meses de diciembre y enero fue bastante grande, mayor de lo que habíamos previsto de antemano.
+* El desconocimiento de Django, el uso de herramientas como Bootstrap, así como el funcionamiento de Decide nos hizo avanzar mucho más lentos al comienzo, lo que ha influido directamente en la proyección del progreso de desarrollo.
+
+Por otro lado, algunos puntos positivos a destacar son:
+
+* La comunicación entre los diferentes subsistemas siempre ha sido fluida, poniendo todos los grupos de su parte en las tareas relacionadas, ya fuesen respecto a integración, gestión de incidencias o de otra índole.
+* La estrategia seguida en el repositorio de GitHub consideramos que ha sido bastante apropiada. Bien es cierto que hemos detectado algunos puntos de mejora pero en general estamos orgullosos de la utilización que se ha hecho de esta herramienta.
+
+Para finalizar, concluimos que la realización del proyecto ha requerido una gran cantidad de tiempo por parte de cada uno de los individuos de los diferentes equipos o subsistemas, tanto en la comprensión como en la implementación, las pruebas y la integración entre los distintos subsistemas.
