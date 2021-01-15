@@ -54,6 +54,13 @@ Por otro lado, debido a motivos organizativos, el profesorado decidió que un eq
 ### 2. Descripción del sistema
 ### 3. Visión global del proceso de desarrollo
 #### Ejemplo de cambio
+En este subapartado se pone un ejemplo de una propuesta de cambio y el protocolo de actuación que se llevaría a cabo hasta su finalización del cambio propuesto en el sistema:
+1. En primer lugar, se debe realizar una issue en el tablero del proyecto de Visualización en GitHub. Esta issue deberá contar con las etiquetas correspondientes, la persona o personas asignadas y la urgencia de la realización del cambio. Además, estará inicialmente en la columna “To do”.
+2. El siguiente paso es mover la issue a la columna “In progress” y ejecutar el desarrollo del cambio en el código o documento pertinente por parte de la persona o personas asig-nadas. Una vez esté finalizado, se realiza un commit con la forma prefijada en el aparta-do 6. Gestión del código fuente, haciendo referencia a la issue del cambio. Lo siguiente es realizar un push a la rama ‘developVisualizer’ y mover dicha issue a la columna de “Done”.
+3. Algún miembro del equipo Visualización ajeno al desarrollo de dicho cambio puede comprobar la correcta realización del cambio. Para ello, debe mover la issue a la columna “Review”, realizar las comprobaciones pertinentes y, si da el visto bueno, cerrar la issue y moverla a la columna “Reviewed”.
+4. Cuando el grupo Visualización considere suficiente los cambios realizados en su rama principal (developVisualizer), se pondrá en contacto con los otros subsistemas de Pícaro para establecer un día y hora en el que realizar el merge a la rama principal (master), como lo establece la política de merges preestablecida por los grupos de Pícaro.
+5. Por último, una vez realizado todo este proceso se llevarán a cabo todas las tareas de in-tegración continua de pruebas en ‘Travis’ y despliegue en ‘Heroku’.
+
 ### 4. Entorno de desarrollo
 ### 5. Gestión de incidencias
 #### Gestión de incidencias internas
