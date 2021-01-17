@@ -33,7 +33,7 @@ Para dejar constancia del trabajo realizado en este proyecto por parte de cada u
 | Guerrero Romero, Martín Arturo | 91h | 28 | 3081| 6 | 11+14 | Modo oscuro de la parte de visualización, internacionalización del proyecto y creación de nuevas vistas |
 | Gutiérrez Prieto, Gabriel | 38h | 16 | 122 | 4 | 9+8 | Bot de Discord, gráfica de barras y gráfica en tiempo real |
 | Lopez, Thibaut | 48h | 26 | 1058 | 5 | 9+14 | Envío de correos y exportar en PNG |
-| Soto Ponce, David | 75.3h | 19 | 213 | 6 | 11+12 | Visualización de una gráfica circular y visualización del número de votos que tiene una votación no finalizada |
+| Soto Ponce, David | 75.3h | 19 | 302 | 6 | 11+12 | Visualización de una gráfica circular y visualización del número de votos que tiene una votación no finalizada |
 
 Para aportar evidencias sobre el número de horas que cada miembro del equipo ha dedicado en el proyecto se ha utilizado la herramienta Clockify, herramienta de seguimiento del tiempo para contabilizar la duración que ha tenido la realización de cada una de las tareas implementadas. Para mayor claridad de estos datos, se hizo uso de un espacio de trabajo (workspace) privado del equipo y se establecieron diferentes tareas (task).
 
