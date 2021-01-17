@@ -176,7 +176,18 @@ Los indicadores de calidad que se han usado en el proyecto son:
 ### 8. Gestión de liberaciones, despliegue y entregas
 ####Gestión de liberaciones
 Solo se ha realizado una única liberación que sustituye la versión final del proyecto. En ella, todos los incrementos de todos los subgrupos funcionan perfectamente en armonía en una única rama (master) y no existe ningún fallo. Tras esta liberación no se realizarán más puesto que el proyecto ya habrá acabado. 
-Además de esta liberación se pueden encontrar otras dos anteriores a la intervención de decide-pícaro en el sistema. Estas provienen por tanto del sistema original que se puede encontrar en el repositorio https://github.com/EGCETSII/decide.git. 
+Además de esta liberación se pueden encontrar otras dos anteriores a la intervención de decide-pícaro en el sistema. Estas provienen por tanto del sistema original que se puede encontrar en el repositorio https://github.com/EGCETSII/decide.git.
+####Gestión de despliegue 
+Para que cada desarrollador pueda desplegar en local el sistema han seguido las instrucciones de instalación y usado las herramientas descritas en https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide. Al ser estas directivas aportadas por el profesorado de la asignatura de EGC, no se entrarán en detalles acerca del despliegue local. 
+
+Respecto al despliegue en remoto se ha usado la plataforma Heroku. Para ello añadimos los siguiente en los ficheros del repositorio correspondiente: 
+* requirements.txt: “django-heroku” 
+* .travis.yml: se modificó el apartado de “script” y “deploy”. 
+* travis_local_settings.py: archivo creado para poder utilizar Travis. 
+
+Estos cambios además de permitir el despliegue de Heroku permiten el uso de la plataforma Travis, que agiliza el despliegue de la rama master en Heroku y lanza tests y análisis del código de forma automática. 
+
+Todos estos cambios pueden verse en sus archivos correspondiente en el repositorio de decide-pícaro.  
 ### 9. Ejercicio de propuesta de cambio
 ### 10. Conclusiones y trabajo futuro
 Tras la finalización del proyecto, el equipo de pícaro-visualización considera que no han sido sencillas las gestiones necesarias para la correcta realización del proyecto respecto al conjunto de grupos implicados. Los principales puntos de mejora son:
