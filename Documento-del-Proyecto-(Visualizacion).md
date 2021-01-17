@@ -30,7 +30,7 @@ Para dejar constancia del trabajo realizado en este proyecto por parte de cada u
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:----------:|
 | Franco Sánchez, Pablo | 67| 84| 550| 6 | 8 | Bot de Telegram, pódium de las opciones más votada de una votación y página de home de visualización |
 | García Villalobos, Abraham | 80 | 22 | 260 | 6 | 6 | Visualización de una gráfica de barras y exportación a formato PDF y PNG de la tabla y gráficas de los resultados |
-| Guerrero Romero, Martín Arturo | 65 | 13 | 260 | 6 | 9 | Modo oscuro de la parte de visualización, internacionalización del proyecto y creación de nuevas vistas |
+| Guerrero Romero, Martín Arturo | 65 | 13 | 2749| 6 | 9 | Modo oscuro de la parte de visualización, internacionalización del proyecto y creación de nuevas vistas |
 | Gutiérrez Prieto, Gabriel | 70 | 14 | 280 | 7 | 7 | Bot de Discord, gráfica de barras y gráfica en tiempo real |
 | Lopez, Thibaut | 65 | 13 | 260 | 6 | 6 | Envío de correos y exportar en PNG |
 | Soto Ponce, David | 65 | 13 | 260 | 6 | 6 | Visualización de una gráfica circular y visualización del número de votos que tiene una votación no finalizada |
