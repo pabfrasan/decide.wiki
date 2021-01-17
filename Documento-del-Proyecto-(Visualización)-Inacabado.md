@@ -104,12 +104,18 @@ El siguiente paso es arrancar la máquina virtual y tendrás que seguir los paso
 Una vez hecho eso, para que podamos acceder a la carpeta, añadimos nuestro usuario al grupo vboxsf con el comando: usermod -aG vboxsf egc reboot 
 Tras el reinicio de la máquina virtual, en la carpeta del sistema anfitrión tendremos el mismo contenido que en la máquina virtual.
  AQUI FALTA IMAGEN
+
 Para empezar a trabajar con el código tenemos que clonar el repositorio https://github.com/pabfrasan/decide en Visual Studio Code, para ello tenemos que clicar en este icono que se encuentra en la parte izquierda y pinchar sobre los tres puntos suspensivos que aparecen al darle al icono anterior. Ahora debería de salir la opción de clonar el repositorio, pinchando en clone y ahí ponemos la url anterior.
+
 Hemos usado la versión de Visual Studio Code 1.52.1. Para instalar nuestro sistema y subsistemas relacionados para hacer funcionar el sistema al completo hay primero que instalar Python, para eso hay que descargar el ejecutable desde https://www.python.org/downloads/ y ejecutarlo. Una vez instalado Python, debemos clonar el repositorio donde está el sistema en una carpeta de nuestro pc, esto se puede hacer poniendo el comando “git clone https://github.com/pabfrasan/decide” en la terminal y en la carpeta en la que queremos clonarlo.
+
 Después, debemos crear un espacio virtual con el siguiente comando “python3 -m venv <myenvname>” y cambiar a ese espacio virtual con el comando “source <myenvname>/bin/actívate”. Si ponemos el comando “deactivate” podremos salir de este espacio virtual. Ahora con el espacio virtual activo, debemos instalar el archivo requirements.txt, que nos instalará todas las herramientas que hacen falta para que el sistema funcione. Estas herramientas son: Django versión 2.0, pycryptodome versión 3.6.6, djangorestframework versión 3.7.7, django-cors-headers versión 2.1.0, requests versión 2.18.4, django-filter versión 1.1.0, psycopg2-binary versión 2.8.4, django-rest-swagger versión 2.2.0, coverage versión 4.5.2, django-nose versión 1.4.6, jsonnet versión 0.12.1, django-heroku y gunicorn. Una vez instaladas estas herramientas, debemos crear un archivo local_settings.py, cuya configuración puede ser parecida a esto: 
  FALTA IMAGEN 2
+
 Una vez creado el archivo, debemos crear la base de datos postgres con los comandos “sudo su -postgres”; “psql -c “create user decide with password ‘complexpassword’””; “psql -c “create database decidedb owner decide””. 
+
 Una vez creada la base de datos debemos prepararla y para ello nos vamos a la carpeta del proyecto decide y ponemos el siguiente comando “./manage.py migrate”. A continuación, debemos crear el superusuario de nuestro sistema con el comando “. /manage.py createsuperuser” donde tendremos que poner el usuario y contraseña que queramos.  
+
 Por último, debemos lanzar el sistema en local con el comando “. /manage.py runserver” y poner en nuestro navegador favorito http://localhost:8000. 
 ### 5. Gestión de incidencias
 #### Gestión de incidencias internas
