@@ -28,7 +28,7 @@ Para dejar constancia del trabajo realizado en este proyecto por parte de cada u
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:----------:|
-| Franco Sánchez, Pablo | 65 | 13 | 260 | 6 | 6 | Bot de Telegram y pódium de las opciones más votada de una votación |
+| Franco Sánchez, Pablo | 65 | 13 | 260 | 6 | 6 | Bot de Telegram, pódium de las opciones más votada de una votación y página de home de visualización |
 | García Villalobos, Abraham | 65 | 13 | 260 | 6 | 6 | Visualización de una gráfica de barras y exportación a formato PDF y PNG de la tabla y gráficas de los resultados |
 | Guerrero Romero, Martín Arturo | 65 | 13 | 260 | 6 | 6 | Modo oscuro de la parte de visualización, internacionalización del proyecto y creación de nuevas vistas |
 | Gutiérrez Prieto, Gabriel | 70 | 14 | 280 | 7 | 7 | Bot de Discord |
@@ -39,11 +39,11 @@ Para aportar evidencias sobre el número de horas que cada miembro del equipo ha
 
 Para aportar evidencias sobre el número de commits y líneas de código (LoC en la tabla, del inglés “Lines of Code”) se ha seguido la recomendación del profesor de prácticas, José A. Galindo, y hemos utilizado la herramienta ‘git-fame’. La instalación y uso de esta herramienta fue realizada por parte del miembro del equipo David Soto Ponce. Para ello se siguieron las instrucciones expuestas en el repositorio de GitHub del siguiente enlace: [git-fame](https://github.com/casperdcl/git-fame)
 
-Para aportar evidencias sobre el número de issues y tests realizados por cada uno de los miem-bros del equipo, se ha hecho un seguimiento manual a través de la herramienta GitHub. En el caso de los test, hemos realizado un seguimiento de los commits en los que se han hecho di-chos tests, mientras que en las issues hemos obtenido la información del tablero de issues de GitHub.
+Para aportar evidencias sobre el número de issues y tests realizados por cada uno de los miembros del equipo, se ha hecho un seguimiento manual a través de la herramienta GitHub. En el caso de los test, hemos realizado un seguimiento de los commits en los que se han hecho dichos tests, mientras que en las issues hemos obtenido la información del tablero de issues de GitHub.
 
 Por último, respecto a los incrementos realizados, en la tabla solo constan los de mayor dificultad realizados por cada uno de los miembros del equipo. A continuación se expone una lista más detallada de cada uno de los incrementos realizados por cada miembro del equipo:
 
-* **Franco Sánchez, Pablo**: Bot de Telegram que avisa a tiempo real sobre el inicio, finalización y recuento de las votaciones y pódium de las tres opciones más votada de una votación que se está visualizando.
+* **Franco Sánchez, Pablo**: Bot de Telegram que avisa a tiempo real sobre el inicio, finalización y recuento de las votaciones, pódium de las tres opciones más votada de una votación que se está visualizando y una página de inicio de visualización en la que aparecen las votaciones del sistema.
 * **García Villalobos, Abraham**: Gráfica de barras sobre una votación finalizada, exportación de la gráfica circular y la gráfica de barras en imagen formato PNG y exportación de la tabla y ambas gráficas en archivo formato PDF.
 * **Guerrero Romero, Martín Arturo**: Modo oscuro de toda la parte de visualización, inter-nacionalización de todo el proyecto, vistas de “_contact us_” y “_about us_” y mejora del CSS de la parte de visualización.
 * **Gutiérrez Prieto, Gabriel**: Bot de Discord
@@ -56,11 +56,11 @@ La integración inicial del equipo pícaro estaba formada por dos equipos: visua
 Por otro lado, debido a motivos organizativos, el profesorado decidió que un equipo que no había encontrado con quién integrarse se uniese a la integración previa ya realizada por el equipo pícaro, dando finalmente el equipo actual: **decide-pícaro-autenticación**, **decide-pícaro-votación** y **decide-pícaro-visualización**. Esta integración sorpresa y de última hora nos cogió desprevenidos. Sin embargo, consideramos que la experiencia ha sido positiva, no habiendo existido ningún problema de comunicación ni en llegar a acuerdos. Esto también se aplica al equipo de votación. Todas las integraciones se han hecho de manera no presencial debido a la situación sanitaria actual.
 
 ### 2. Descripción del sistema
-La aplicación se basa en el framework de Python, Django. Más concretamente en un pro-yecto existente llamado Decide. El grupo de Pícaro ha cogido este proyecto para añadirle más funcionalidades.
+La aplicación se basa en el framework de Python, Django. Más concretamente en un proyecto existente llamado Decide. El grupo de Pícaro ha cogido este proyecto para añadirle más funcionalidades.
  
 Para conocer la arquitectura del sistema y como se monta ver el punto “4. Entorno de desarrollo”. Adicionalmente habrá que meter una variable de entorno con el token del bot de Telegram.
  
-En este documento no entraremos en variables de entorno de los otros subgrupos de Píca-ro, ya que lo explicaran en su respectiva documentación.
+En este documento no entraremos en variables de entorno de los otros subgrupos de Pícaro, ya que lo explicaran en su respectiva documentación.
 Incrementos añadidos al sistema:
 
 **Página de home añadida**: antes para poder realizar la visualización de las votaciones se debía poner una url donde se elegía la votación por id (ej: http://localhost:8000/visualizer/1, para la votación de id 1). Entonces se decidió añadir una página principal de visualización (http://localhost:8000/visualizer), donde aparecerán todas las votaciones del sistema y se podrá seleccionar una en concreto, para ver más detalles.
@@ -80,13 +80,13 @@ Pódium: en la vista de una votación se ha implementado un podio, en el cual se
 Dark mode: se ha integrado un modo oscuro para las páginas de visualización. Este tiene cookies que permiten guardar este estado, haciendo que no haga falta cambiarlo nueva-mente durante la navegación.
 **Exportaciones**: para que cada usuario pueda tener la información en cualquier momento, se ha facilitado la funcionalidad para exportar la información. Se realizan exportaciones PDF de toda la información de la votación (tabla con votos, gráficas) y también se pueden exportar individualmente las gráficas a PNG
 
-**Mejora del css**: se han realizado mejoras sustanciales al css de las páginas de visualiza-ción, con la intención de que las páginas sean más atractivas.
+**Mejora del css**: se han realizado mejoras sustanciales al css de las páginas de visualización, con la intención de que las páginas sean más atractivas.
 
 ### 3. Visión global del proceso de desarrollo
 #### Ejemplo de cambio
 En este subapartado se pone un ejemplo de una propuesta de cambio y el protocolo de actuación que se llevaría a cabo hasta su finalización del cambio propuesto en el sistema:
 1. En primer lugar, se debe realizar una issue en el tablero del proyecto de Visualización en GitHub. Esta issue deberá contar con las etiquetas correspondientes, la persona o personas asignadas y la urgencia de la realización del cambio. Además, estará inicialmente en la columna “To do”.
-2. El siguiente paso es mover la issue a la columna “In progress” y ejecutar el desarrollo del cambio en el código o documento pertinente por parte de la persona o personas asig-nadas. Una vez esté finalizado, se realiza un commit con la forma prefijada en el aparta-do 6. Gestión del código fuente, haciendo referencia a la issue del cambio. Lo siguiente es realizar un push a la rama ‘developVisualizer’ y mover dicha issue a la columna de “Done”.
+2. El siguiente paso es mover la issue a la columna “In progress” y ejecutar el desarrollo del cambio en el código o documento pertinente por parte de la persona o personas asig-nadas. Una vez esté finalizado, se realiza un commit con la forma prefijada en el apartado 6. Gestión del código fuente, haciendo referencia a la issue del cambio. Lo siguiente es realizar un push a la rama ‘developVisualizer’ y mover dicha issue a la columna de “Done”.
 3. Algún miembro del equipo Visualización ajeno al desarrollo de dicho cambio puede comprobar la correcta realización del cambio. Para ello, debe mover la issue a la columna “Review”, realizar las comprobaciones pertinentes y, si da el visto bueno, cerrar la issue y moverla a la columna “Reviewed”.
 4. Cuando el grupo Visualización considere suficiente los cambios realizados en su rama principal (developVisualizer), se pondrá en contacto con los otros subsistemas de Pícaro para establecer un día y hora en el que realizar el merge a la rama principal (master), como lo establece la política de merges preestablecida por los grupos de Pícaro.
 5. Por último, una vez realizado todo este proceso se llevarán a cabo todas las tareas de in-tegración continua de pruebas en ‘Travis’ y despliegue en ‘Heroku’.
@@ -131,6 +131,17 @@ Enlace de esta incidencia: [Incidencia 108](https://github.com/pabfrasan/decide/
 Este incidencia fue descubierta por Pedro Coza, el cual abrió la incidencia asignando el label “Incidencia intergrupal”, se puede comprobar que tanto el título como la descripción de la incidencia cumplen con los requisitos establecidos en el protocolo, incluso Pedro incluyo en la descripción alguna posible solución para esta incidencia, Pedro en este caso le asignó la incidencia a Martín Arturo Guerrero Romero, ya que aunque el conflicto se debía a que un archivo daba conflicto, este conflicto se producía por un commit realizado por Martín. Martín al ver la incidencia, aunque la descripción le ayudo a entender lo que pasaba, le pidió una información más descriptiva a Pedro vía WhatsApp, tras darle por esta vía toda la información que necesitaba, Martín soluciono lo errores y subió la solución en forma de commit, el cual adjunto en la descripción de la incidencia, y avisó a Pedro de que la incidencia ya había sido solucionada, moviendo esta a la columna Done. Pedro en este caso, es el encargado de verificar que la solución de la incidencia funciona correctamente, este miembro lo hace, y al revisar que está bien solucionada la incidencia, cierra el issue correspondiente a la incidencia.
 
 ### 6. Gestión del código fuente
+El código fuente con el que trabaja el equipo se encuentra en el repositorio de GitHub https://github.com/pabfrasan/decide.git y es accesible por todos los grupos que forman decide-pícaro. El código que se encuentra ahí es el de toda la plataforma de Decide y se obtuvo de su repositorio original https://github.com/EGCETSII/decide.git.
+
+Nuestro repositorio se encuentra dividido en varias ramas según el subsistema de la plata-forma en el que se va a trabajar, y que permiten a los subgrupos trabajar de forma separada sobre su subsistema. Para el equipo de visualización, denotaremos tres importantes:
+
+*master: la rama más importante porque es aquella en la que convergen las ramas de todos los subgrupos y es desplegada y por tanto accesible mediante Heroku. Es fundamental que esta rama no posea ningún fallo pues es la que establece si la pla-taforma funciona como es debido en todo momento. Es accesible mediante la URL https://github.com/pabfrasan/decide/tree/master (al estar definida como la rama default del repositorio también es accesible por la URL https://github.com/pabfrasan/decide).
+
+*developVisualizer: esta es la rama dedicada al trabajo de nuestro equipo en con-creto. Sirve para unificar las aportaciones de los miembros de nuestro subgrupo y para preparar un único bloque de modificaciones funcionales para ser unificadas a master. Esta rama solo debe ser modificada por los miembros de nuestro subgrupo, puesto que los otros equipos poseen su propia rama que cumpla la misma función. Es accesible mediante la URL https://github.com/pabfrasan/decide/tree/developVisualizer .
+
+*DevelopVisualizerNombre (donde nombre corresponde al nombre de un desarro-llador del equipo): esta es una rama personal y reservada a cada programador. To-dos los miembros del equipo poseen una y son libres de aportar su código en ella. En principio, están reservadas al desarrollador al que hacen referencia, pero otro puede utilizarla si así lo permite su propietario; por ejemplo, en el caso de que el propietario necesite ayuda de otro programador para solucionar un fallo propio de su rama. Estas ramas son accesibles mediante las URL https://github.com/pabfrasan/decide/tree/developVisualizerNombre sustituyendo nombre por Abraham, David, Gabriel, Martin, Pablo y Thibaut.
+
+Los desarrolladores utilizan varias técnicas para realizar sus commits. Algunos trabajan localmente sus incrementos y tratan los fallos que puedan surgir, y solo suben su código cuando están seguros de que todo es funcional. Otros, usan su rama para almacenar su trabajo de forma segura y realizan varios commits durante el desarrollo de un incremento, porque actualizan poco a poco el código.
 ### 7. Gestión de la construcción e integración continua
 ### 8. Gestión de liberaciones, despliegue y entregas
 ### 9. Ejercicio de propuesta de cambio
