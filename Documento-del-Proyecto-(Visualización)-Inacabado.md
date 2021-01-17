@@ -56,23 +56,30 @@ La integración inicial del equipo pícaro estaba formada por dos equipos: visua
 Por otro lado, debido a motivos organizativos, el profesorado decidió que un equipo que no había encontrado con quién integrarse se uniese a la integración previa ya realizada por el equipo pícaro, dando finalmente el equipo actual: **decide-pícaro-autenticación**, **decide-pícaro-votación** y **decide-pícaro-visualización**. Esta integración sorpresa y de última hora nos cogió desprevenidos. Sin embargo, consideramos que la experiencia ha sido positiva, no habiendo existido ningún problema de comunicación ni en llegar a acuerdos. Esto también se aplica al equipo de votación. Todas las integraciones se han hecho de manera no presencial debido a la situación sanitaria actual.
 
 ### 2. Descripción del sistema
-La aplicación se basa en el framework de Python, Django. Más concretamente en un pro-yecto existente llamado Decide. El grupo de Pícaro ha cogido este proyecto para añadirle más funcionalidades. 
-Para conocer la arquitectura del sistema y como se monta ver el punto “4. Entorno de desarrollo”. Adicionalmente habrá que meter una variable de entorno con el token del bot de Telegram. 
+La aplicación se basa en el framework de Python, Django. Más concretamente en un pro-yecto existente llamado Decide. El grupo de Pícaro ha cogido este proyecto para añadirle más funcionalidades.
+ 
+Para conocer la arquitectura del sistema y como se monta ver el punto “4. Entorno de desarrollo”. Adicionalmente habrá que meter una variable de entorno con el token del bot de Telegram.
+ 
 En este documento no entraremos en variables de entorno de los otros subgrupos de Píca-ro, ya que lo explicaran en su respectiva documentación.
 Incrementos añadidos al sistema:
+
 **Página de home añadida**: antes para poder realizar la visualización de las votaciones se debía poner una url donde se elegía la votación por id (ej: http://localhost:8000/visualizer/1, para la votación de id 1). Entonces se decidió añadir una página principal de visualización (http://localhost:8000/visualizer), donde aparecerán todas las votaciones del sistema y se podrá seleccionar una en concreto, para ver más detalles.
 Página about us: se ha añadido una página con los datos del equipo de visualización, tanto sus perfiles de GitHub.
 Página de contact us: se ha añadido una página donde se podrá ver información relevante del equipo. También se podrá mandar un correo al email del equipo de visualización.
-**Gráficas**: se han añadido varios tipos de gráficas para representar información de manera visual, así siendo más fácil leer los datos de una votación. Se han implementado estas gra-ficas:
-•	Gráfica de barra para todas las votaciones: indica cuantos votos tiene cada votación.
-•	Grafica en tiempo real: muestra información de la votación en tiempo real.
-•	Gráfica circular: representa de manera sencilla las opciones más votadas.
-•	Gráfica de barras: ayuda a la representación de los datos.
+
+**Gráficas**: se han añadido varios tipos de gráficas para representar información de manera visual, así siendo más fácil leer los datos de una votación. Se han implementado estas graficas:
+* Gráfica de barra para todas las votaciones: indica cuantos votos tiene cada votación.
+* Grafica en tiempo real: muestra información de la votación en tiempo real.
+* Gráfica circular: representa de manera sencilla las opciones más votadas.
+* Gráfica de barras: ayuda a la representación de los datos.
+
 **Bot de Telegram**: se ha implementado un bot de Telegram que notifica por un grupo los hitos más relevantes de una votación y también su resultado. Cuando un administrador le da a “Start” una votación, el bot notifica con “La votación <<Nombre de la votación>> ha comenzado”. Tiene una funcionalidad muy parecida para cuando las votaciones terminan. Luego, cuando se hace un recuento de los votos, de manera automática el bot notifica la votación con el número de votos de las opciones. El token del bot reside en las variables del sistema para que nadie pueda dar mal uso de este.
 Pódium: en la vista de una votación se ha implementado un podio, en el cual se muestran las 3 opciones más votadas y el número de votos de estas opciones.
+
 **Internalización**: se ha añadido internalización a la página en distintos idiomas. Ahora se puede elegir entre: inglés, español, francés y alemán.
 Dark mode: se ha integrado un modo oscuro para las páginas de visualización. Este tiene cookies que permiten guardar este estado, haciendo que no haga falta cambiarlo nueva-mente durante la navegación.
 **Exportaciones**: para que cada usuario pueda tener la información en cualquier momento, se ha facilitado la funcionalidad para exportar la información. Se realizan exportaciones PDF de toda la información de la votación (tabla con votos, gráficas) y también se pueden exportar individualmente las gráficas a PNG
+
 **Mejora del css**: se han realizado mejoras sustanciales al css de las páginas de visualiza-ción, con la intención de que las páginas sean más atractivas.
 
 ### 3. Visión global del proceso de desarrollo
