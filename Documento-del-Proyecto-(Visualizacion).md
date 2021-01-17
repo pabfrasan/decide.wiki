@@ -28,18 +28,18 @@ Para dejar constancia del trabajo realizado en este proyecto por parte de cada u
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:----------:|
-| Franco Sánchez, Pablo | 67| 84| 550| 6 | 8 | Bot de Telegram, pódium de las opciones más votada de una votación y página de home de visualización |
-| García Villalobos, Abraham | 80 | 22 | 260 | 6 | 6 | Visualización de una gráfica de barras y exportación a formato PDF y PNG de la tabla y gráficas de los resultados |
-| Guerrero Romero, Martín Arturo | 65 | 13 | 2749| 6 | 9 | Modo oscuro de la parte de visualización, internacionalización del proyecto y creación de nuevas vistas |
-| Gutiérrez Prieto, Gabriel | 70 | 14 | 280 | 7 | 7 | Bot de Discord, gráfica de barras y gráfica en tiempo real |
-| Lopez, Thibaut | 65 | 13 | 260 | 6 | 6 | Envío de correos y exportar en PNG |
-| Soto Ponce, David | 65 | 13 | 260 | 6 | 6 | Visualización de una gráfica circular y visualización del número de votos que tiene una votación no finalizada |
+| Franco Sánchez, Pablo | 65.5h| 84| 550| 6 | 9+10 | Bot de Telegram, pódium de las opciones más votada de una votación y página de home de visualización |
+| García Villalobos, Abraham | 80.5h | 35 | 476 | 6 | 10+15 | Visualización de una gráfica de barras y exportación a formato PDF y PNG de la tabla y gráficas de los resultados |
+| Guerrero Romero, Martín Arturo | 91h | 28 | 3081| 6 | 11+14 | Modo oscuro de la parte de visualización, internacionalización del proyecto y creación de nuevas vistas |
+| Gutiérrez Prieto, Gabriel | 38h | 16 | 122 | 4 | 9+8 | Bot de Discord, gráfica de barras y gráfica en tiempo real |
+| Lopez, Thibaut | 48h | 26 | 1058 | 5 | 9+14 | Envío de correos y exportar en PNG |
+| Soto Ponce, David | 75.3h | 19 | 213 | 6 | 11+12 | Visualización de una gráfica circular y visualización del número de votos que tiene una votación no finalizada |
 
 Para aportar evidencias sobre el número de horas que cada miembro del equipo ha dedicado en el proyecto se ha utilizado la herramienta Clockify, herramienta de seguimiento del tiempo para contabilizar la duración que ha tenido la realización de cada una de las tareas implementadas. Para mayor claridad de estos datos, se hizo uso de un espacio de trabajo (workspace) privado del equipo y se establecieron diferentes tareas (task).
 
 Para aportar evidencias sobre el número de commits y líneas de código (LoC en la tabla, del inglés “Lines of Code”) se ha seguido la recomendación del profesor de prácticas, José A. Galindo, y hemos utilizado la herramienta ‘git-fame’. La instalación y uso de esta herramienta fue realizada por parte del miembro del equipo David Soto Ponce. Para ello se siguieron las instrucciones expuestas en el repositorio de GitHub del siguiente enlace: [git-fame](https://github.com/casperdcl/git-fame)
 
-Para aportar evidencias sobre el número de issues y tests realizados por cada uno de los miembros del equipo, se ha hecho un seguimiento manual a través de la herramienta GitHub. En el caso de los test, hemos realizado un seguimiento de los commits en los que se han hecho dichos tests, mientras que en las issues hemos obtenido la información del tablero de issues de GitHub.
+Para aportar evidencias sobre el número de issues y tests realizados por cada uno de los miembros del equipo, se ha hecho un seguimiento manual a través de la herramienta GitHub. En el caso de los test, hemos realizado un seguimiento de los commits en los que se han hecho dichos tests, mientras que en las issues hemos obtenido la información del tablero de issues de GitHub. Respecto a las issues, el primer valor representa el número de issues en la que el miembro del equipo es autor, mientras que el segundo valor representa el número de issues que le han asig-nado.
 
 Por último, respecto a los incrementos realizados, en la tabla solo constan los de mayor dificultad realizados por cada uno de los miembros del equipo. A continuación se expone una lista más detallada de cada uno de los incrementos realizados por cada miembro del equipo:
 
