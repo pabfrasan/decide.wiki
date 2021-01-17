@@ -103,7 +103,7 @@ El siguiente paso es arrancar la máquina virtual y tendrás que seguir los paso
 
 Una vez hecho eso, para que podamos acceder a la carpeta, añadimos nuestro usuario al grupo vboxsf con el comando: usermod -aG vboxsf egc reboot 
 Tras el reinicio de la máquina virtual, en la carpeta del sistema anfitrión tendremos el mismo contenido que en la máquina virtual.
- AQUI FALTA IMAGEN
+![](https://github.com/pabfrasan/decide/blob/master/resources/Captura_de_pantalla_para_documetacion.png "")
 
 Para empezar a trabajar con el código tenemos que clonar el repositorio https://github.com/pabfrasan/decide en Visual Studio Code, para ello tenemos que clicar en este icono que se encuentra en la parte izquierda y pinchar sobre los tres puntos suspensivos que aparecen al darle al icono anterior. Ahora debería de salir la opción de clonar el repositorio, pinchando en clone y ahí ponemos la url anterior.
 
