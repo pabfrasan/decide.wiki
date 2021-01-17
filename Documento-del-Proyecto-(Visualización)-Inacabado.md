@@ -188,7 +188,10 @@ Respecto al despliegue en remoto se ha usado la plataforma Heroku. Para ello añ
 Estos cambios además de permitir el despliegue de Heroku permiten el uso de la plataforma Travis, que agiliza el despliegue de la rama master en Heroku y lanza tests y análisis del código de forma automática. 
 
 Todos estos cambios pueden verse en sus archivos correspondiente en el repositorio de decide-pícaro.  
+#### Gestión de entregas
+La única entrega que se ha realizado fue al final del Milestone 3 cuya fecha se fijó al inicio del proyecto. En esta entrega se encuentra la última versión el sistema junto a la documentación generada por cada uno de los subgrupos de decide-pícaro. 
 ### 9. Ejercicio de propuesta de cambio
+FALTA
 ### 10. Conclusiones y trabajo futuro
 Tras la finalización del proyecto, el equipo de pícaro-visualización considera que no han sido sencillas las gestiones necesarias para la correcta realización del proyecto respecto al conjunto de grupos implicados. Los principales puntos de mejora son:
 
