@@ -225,3 +225,30 @@
     <li>El subsistema de visualización necesitaba tener sus implementaciones en la rama master, para así tener esta desplegada en 'Heroku' y poder realizar sus test sobre la base de datos de 'Heroku'.</li>
   </ul>
 </dl>
+
+### Acta 17/01/2021
+<dl>
+  <dt>Duración:</dt>
+  <dd>Una hora y cincuenta minutos (12:00 - 13:50)</dd>
+  <dt>Asistentes:</dt>
+  <ul>
+    <li>Aguilar Alhama, Andrés</li>
+    <li>Guerrero Romero, Martín Arturo</li>
+    <li>Franco Sánchez, Pablo</li>
+    <li>Lopez, Thibaut</li>
+    <li>Gutiérrez Prieto, Gabriel</li>
+    <li>Correa López, Florentina</li>
+  </ul>
+  <dt>Decisiones tomadas:</dt>
+  <ul>
+    <li>Entre todos los representantes de los diferentes sistemas del grupo pícaro, se llego a la conclusión que durante el día de la reunión, 
+se pueden realizar ciertos commits directamente a master, siempre y cuando sean pequeños, y estos se hagan durante alguna reunión donde estén presentes 
+todos los grupos.</li>
+  </ul>
+  <dt>Motivos:</dt>
+  <ul>
+    <li>Hacer merge de la ramas de los diferentes sistemas a master.</li>
+    <li>Desplegar el sistema final en Heroku.</li>
+  </ul>
+</dl>
+
