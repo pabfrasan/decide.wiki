@@ -164,6 +164,7 @@ El .travis.yml para configurar Travis, es muy parecido al usado en las práctica
 * Se ha añadido la instalación de geckodriver para lanzar las pruebas.
 * Se ha añadido la instalación de Chrome para lanzar las pruebas
 * Se ha modificado el lanzamiento de las pruebas para solo correr los del grupo pí-caro: autentificación, votación y visualización.
+
 Heroku es la herramienta que utilizamos para mantener el código desplegado en la red. Solo esta desplegado el código que se encuentra en la rama máster, que se desplegará automáticamente ya que Travis se encarga de ello. El despliegue se hará en: [enlace a la nuestra página de heroku](https://picaro-decide.herokuapp.com/). Incorporamos la herramienta de Codacy para mantener el código sano y ver su cobertura. Tenemos analizando las ramas principales de cada grupo y la rama máster.
 Los indicadores de calidad que se han usado en el proyecto son: 
 * __Cobertura__: con esta indicación podemos observar cuanto de nuestro código este cubierto por las pruebas y saber que partes necesitan ser probadas. 
