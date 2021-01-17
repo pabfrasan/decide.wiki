@@ -135,14 +135,36 @@ El código fuente con el que trabaja el equipo se encuentra en el repositorio de
 
 Nuestro repositorio se encuentra dividido en varias ramas según el subsistema de la plata-forma en el que se va a trabajar, y que permiten a los subgrupos trabajar de forma separada sobre su subsistema. Para el equipo de visualización, denotaremos tres importantes:
 
-*master: la rama más importante porque es aquella en la que convergen las ramas de todos los subgrupos y es desplegada y por tanto accesible mediante Heroku. Es fundamental que esta rama no posea ningún fallo pues es la que establece si la pla-taforma funciona como es debido en todo momento. Es accesible mediante la URL https://github.com/pabfrasan/decide/tree/master (al estar definida como la rama default del repositorio también es accesible por la URL https://github.com/pabfrasan/decide).
+* master: la rama más importante porque es aquella en la que convergen las ramas de todos los subgrupos y es desplegada y por tanto accesible mediante Heroku. Es fundamental que esta rama no posea ningún fallo pues es la que establece si la plataforma funciona como es debido en todo momento. Es accesible mediante la URL https://github.com/pabfrasan/decide/tree/master (al estar definida como la rama default del repositorio también es accesible por la URL https://github.com/pabfrasan/decide).
 
-*developVisualizer: esta es la rama dedicada al trabajo de nuestro equipo en con-creto. Sirve para unificar las aportaciones de los miembros de nuestro subgrupo y para preparar un único bloque de modificaciones funcionales para ser unificadas a master. Esta rama solo debe ser modificada por los miembros de nuestro subgrupo, puesto que los otros equipos poseen su propia rama que cumpla la misma función. Es accesible mediante la URL https://github.com/pabfrasan/decide/tree/developVisualizer .
+* developVisualizer: esta es la rama dedicada al trabajo de nuestro equipo en concreto. Sirve para unificar las aportaciones de los miembros de nuestro subgrupo y para preparar un único bloque de modificaciones funcionales para ser unificadas a master. Esta rama solo debe ser modificada por los miembros de nuestro subgrupo, puesto que los otros equipos poseen su propia rama que cumpla la misma función. Es accesible mediante la URL https://github.com/pabfrasan/decide/tree/developVisualizer .
 
-*DevelopVisualizerNombre (donde nombre corresponde al nombre de un desarro-llador del equipo): esta es una rama personal y reservada a cada programador. To-dos los miembros del equipo poseen una y son libres de aportar su código en ella. En principio, están reservadas al desarrollador al que hacen referencia, pero otro puede utilizarla si así lo permite su propietario; por ejemplo, en el caso de que el propietario necesite ayuda de otro programador para solucionar un fallo propio de su rama. Estas ramas son accesibles mediante las URL https://github.com/pabfrasan/decide/tree/developVisualizerNombre sustituyendo nombre por Abraham, David, Gabriel, Martin, Pablo y Thibaut.
+* DevelopVisualizerNombre (donde nombre corresponde al nombre de un desarrollador del equipo): esta es una rama personal y reservada a cada programador. Todos los miembros del equipo poseen una y son libres de aportar su código en ella. En principio, están reservadas al desarrollador al que hacen referencia, pero otro puede utilizarla si así lo permite su propietario; por ejemplo, en el caso de que el propietario necesite ayuda de otro programador para solucionar un fallo propio de su rama. Estas ramas son accesibles mediante las URL https://github.com/pabfrasan/decide/tree/developVisualizerNombre sustituyendo nombre por Abraham, David, Gabriel, Martin, Pablo y Thibaut.
 
 Los desarrolladores utilizan varias técnicas para realizar sus commits. Algunos trabajan localmente sus incrementos y tratan los fallos que puedan surgir, y solo suben su código cuando están seguros de que todo es funcional. Otros, usan su rama para almacenar su trabajo de forma segura y realizan varios commits durante el desarrollo de un incremento, porque actualizan poco a poco el código.
+
+| Desarrolladores | Único commit | Múltiples commits| 
+|:------------------:|:-----:|:-------:|
+| Franco Sánchez, Pablo |  | X |
+| García Villalobos, Abraham | X | X |
+| Guerrero Romero, Martín Arturo | X |  |
+| Gutiérrez Prieto, Gabriel |  | X | 
+| Lopez, Thibaut | X |  | 
+| Soto Ponce, David | X | |
 ### 7. Gestión de la construcción e integración continua
+Las herramientas usadas para llevar esto a acabo son:
+* GitHub
+* Travis
+* Codacy
+* Heroku
+
+GitHub servirá para mantener el código compartido y actualizado. También lo usará la herramienta de integración continua Travis. Siempre que se suba una rama a al repositorio, Travis la analizará ejecutando la aplicación y lanzando las pruebas. Adicionalmente des-plegará la aplicación en Heroku y usará Codacy para analizar la cobertura del código.
+
+El .travis.yml para configurar Travis, es muy parecido al usado en las prácticas de esta asignatura. Aunque ha recibido ciertas modificaciones:
+* Se ha añadido la instalación de geckodriver para lanzar las pruebas.
+* Se ha añadido la instalación de Chrome para lanzar las pruebas
+* Se ha modificado el lanzamiento de las pruebas para solo correr los del grupo pí-caro: autentificación, votación y visualización.
+
 ### 8. Gestión de liberaciones, despliegue y entregas
 ### 9. Ejercicio de propuesta de cambio
 ### 10. Conclusiones y trabajo futuro
