@@ -31,8 +31,8 @@ Para dejar constancia del trabajo realizado en este proyecto por parte de cada u
 | Franco Sánchez, Pablo | 67| 84| 550| 6 | 6 | Bot de Telegram, pódium de las opciones más votada de una votación y página de home de visualización |
 | García Villalobos, Abraham | 80 | 22 | 260 | 6 | 6 | Visualización de una gráfica de barras y exportación a formato PDF y PNG de la tabla y gráficas de los resultados |
 | Guerrero Romero, Martín Arturo | 65 | 13 | 260 | 6 | 9 | Modo oscuro de la parte de visualización, internacionalización del proyecto y creación de nuevas vistas |
-| Gutiérrez Prieto, Gabriel | 70 | 14 | 280 | 7 | 7 | Bot de Discord |
-| Lopez, Thibaut | 65 | 13 | 260 | 6 | 6 | Envío de correos |
+| Gutiérrez Prieto, Gabriel | 70 | 14 | 280 | 7 | 7 | Bot de Discord, gráfica de barras y gráfica en tiempo real |
+| Lopez, Thibaut | 65 | 13 | 260 | 6 | 6 | Envío de correos y exportar en PNG |
 | Soto Ponce, David | 65 | 13 | 260 | 6 | 6 | Visualización de una gráfica circular y visualización del número de votos que tiene una votación no finalizada |
 
 Para aportar evidencias sobre el número de horas que cada miembro del equipo ha dedicado en el proyecto se ha utilizado la herramienta Clockify, herramienta de seguimiento del tiempo para contabilizar la duración que ha tenido la realización de cada una de las tareas implementadas. Para mayor claridad de estos datos, se hizo uso de un espacio de trabajo (workspace) privado del equipo y se establecieron diferentes tareas (task).
@@ -45,9 +45,9 @@ Por último, respecto a los incrementos realizados, en la tabla solo constan los
 
 * **Franco Sánchez, Pablo**: Bot de Telegram que avisa a tiempo real sobre el inicio, finalización y recuento de las votaciones, pódium de las tres opciones más votada de una votación que se está visualizando y una página de inicio de visualización en la que aparecen las votaciones del sistema.
 * **García Villalobos, Abraham**: Gráfica de barras sobre una votación finalizada, exportación de la gráfica circular y la gráfica de barras en imagen formato PNG y exportación de la tabla y ambas gráficas en archivo formato PDF.
-* **Guerrero Romero, Martín Arturo**: Modo oscuro de toda la parte de visualización, inter-nacionalización de todo el proyecto, vistas de “_contact us_” y “_about us_” y mejora del CSS de la parte de visualización.
-* **Gutiérrez Prieto, Gabriel**: Bot de Discord
-* **Lopez, Thibaut**: Envío de los datos del formulario de contacto por correo y ubicación de la empresa en ‘_Google Maps_’.
+* **Guerrero Romero, Martín Arturo**: Modo oscuro de toda la parte de visualización, internacionalización del proyecto y casi la totalidad de las traducciones, vistas de “_contact us_” y “_about us_” y mejora del CSS de la parte de visualización.
+* **Gutiérrez Prieto, Gabriel**: Bot de Discord que avisaría sobre el inicio, final y recuento de las votaciones, por des-gracia se decidió que no se implementaría por las dificultades que proponía, aunque par-te de su desarrollo está en la rama developVisualizerGabo con sus commits e incrementos; gráfica de barras para mostrar el número de votos de las votaciones del sistema y gráfica en donut de las votaciones en curso.
+* **Lopez, Thibaut**: Añadida la pregunta de la votación al ver sus datos, enlace a ‘_Google Maps_’ en Contact Us, formateo de la tabla en el pdf, envio de email en el Contact Us, guardar imagen de la gráfica de VisualizerHome, algunas traducciones al francés.
 * **Soto Ponce, David**: Gráfica circular sobre una votación finalizada, tabla del número de votos de una votación en curso y volver (botón) en las diferentes vistas de visualización.
 
 #### Integración con otros equipos
