@@ -100,6 +100,7 @@ El siguiente paso es arrancar la máquina virtual y tendrás que seguir los paso
 * sudo apt-get update
 * sudo apt-get install virtualbox-guest-dkms 
 * sudo apt-get install virtualbox-guest-utils
+
 Una vez hecho eso, para que podamos acceder a la carpeta, añadimos nuestro usuario al grupo vboxsf con el comando: usermod -aG vboxsf egc reboot 
 Tras el reinicio de la máquina virtual, en la carpeta del sistema anfitrión tendremos el mismo contenido que en la máquina virtual.
  AQUI FALTA IMAGEN
