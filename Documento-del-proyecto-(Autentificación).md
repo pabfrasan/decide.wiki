@@ -508,7 +508,7 @@ Respecto al **despliegue remoto interno**, está administrado por [ Aguilar Alha
 
 El **despliegue remoto externo**, el del grupo de proyecto completo, ha sido realizado por [Franco Sánchez, Pablo](https://github.com/pabfrasan) del equipo de Visualización. Es un despliegue de integración continua y se realiza siempre que se realiza un Push a master. Este despliegue esta definido en el fichero `travis.yml` y se trata en el apartado de Gestión de la Integración Continua. Es el encargado de este despliegue quien tiene que añadir las API Keys y la configuración de correo necesarias para las funcionalidades desde el dashboard de Heroku como variables de entorno.
 
-Respecto al despliegue por contenedores o máquinas virtuales, se ha optado por usar el despliegue por contendores usando Docker. La configuración de Docker ha sido realizada por [Franco Sánchez, Pablo](https://github.com/pabfrasan), observamos el script de despliegue de Docker:
+Respecto al despliegue por contenedores o máquinas virtuales, se ha optado por usar el despliegue por contendores usando Docker. La configuración de Docker ha sido realizada por [Franco Sánchez, Pablo](https://github.com/pabfrasan) y modificada por [ Aguilar Alhama, Andrés](https://github.com/Andagualh), observamos el script de despliegue de Docker:
 
 ```
 version: '3.4'
@@ -528,6 +528,8 @@ services:
     restart: always
     container_name: decide_web
     image: decide_web:latest
+    env_file: 
+      .env
     build: .
     command: ash -c "python manage.py migrate && gunicorn -w 5 decide.wsgi --timeout=500 -b 0.0.0.0:5000"
     expose:
@@ -568,14 +570,15 @@ networks:
      config:
        - subnet: 10.5.0.0/16
 ```
+El fichero de construcción crea un contenedor de docker con la aplicación decide, notar que obtiene las variables de entorno necesarias desde un fichero llamado ".env" que está fuera del control de versiones (Dado que contiene información sensible).
 
 Y el Dockerfile:
 
 ```
-from python:3.7-alpine
+from python:alpine
 
 RUN apk add --no-cache git postgresql-dev gcc libc-dev
-RUN apk add --no-cache gcc g++ make libffi-dev python3-dev build-base
+RUN apk add --no-cache gcc g++ make libffi-dev zlib-dev jpeg-dev python3-dev build-base
 
 RUN pip install gunicorn
 RUN pip install psycopg2
@@ -596,6 +599,8 @@ RUN ./manage.py collectstatic
 
 #CMD ["gunicorn", "-w 5", "decide.wsgi", "--timeout=500", "-b 0.0.0.0:5000"]
 ```
+
+Se han añadido las librerías zlib-dev y jpeg-dev a la instalación para poder instalar Tally apropiadamente. Este script ejecuta los comandos de instalación de dependencias necesarias para el despliegue con Docker, copia el local_settings.py desde docker-settings.py y corre un collectstatic antes de lanzar la aplicación.
 
 ### Gestión de entregas
 La primera entrega del proyecto fue gestionada en el Milestone 0 con la inscripción del equipo en el formulario del proyecto, con fecha limite del **30/10/2020**.
