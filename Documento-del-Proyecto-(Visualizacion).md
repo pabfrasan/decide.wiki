@@ -28,10 +28,10 @@ Para dejar constancia del trabajo realizado en este proyecto por parte de cada u
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:----------:|
-| Franco Sánchez, Pablo | 65.5h| 84| 550| 6 | 9+10 | Bot de Telegram, pódium de las opciones más votada de una votación y página de home de visualización |
+| Franco Sánchez, Pablo | 67.5h| 84| 550| 6 | 9+10 | Bot de Telegram, pódium de las opciones más votada de una votación y página de home de visualización |
 | García Villalobos, Abraham | 80.5h | 35 | 476 | 6 | 10+15 | Visualización de una gráfica de barras, exportación a formato PDF y PNG de la tabla y gráficas de los resultados |
 | Guerrero Romero, Martín Arturo | 91h | 28 | 3081| 6 | 11+14 | Modo oscuro de la parte de visualización, internacionalización del proyecto y creación de nuevas vistas |
-| Gutiérrez Prieto, Gabriel | 38h | 16 | 122 | 4 | 9+8 | Bot de Discord, gráfica de barras para todas las votaciones y gráfica en tiempo real para una votación. |
+| Gutiérrez Prieto, Gabriel | 36h | 16 | 122 | 4 | 9+8 | Bot de Discord, gráfica de barras para todas las votaciones y gráfica en tiempo real para una votación. |
 | Lopez, Thibaut | 48h | 26 | 1058 | 5 | 9+14 | Pregunta de la votación, enlace a Google Maps, formateo de la tabla en el pdf, envio de email, exportar a PNG todas las votaciones y tra-ducciones al francés. |
 | Soto Ponce, David | 75.3h | 19 | 302 | 6 | 11+12 | Visualización de una gráfica circular y visualización del número de votos que tiene una votación no finalizada |
 
