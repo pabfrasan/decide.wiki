@@ -47,7 +47,7 @@ Por último, respecto a los incrementos realizados, en la tabla solo constan los
 * **García Villalobos, Abraham**: Gráfica de barras sobre una votación finalizada, exportación de la gráfica circular y la gráfica de barras en imagen formato PNG y exportación de la tabla y ambas gráficas en archivo formato PDF.
 * **Guerrero Romero, Martín Arturo**: Modo oscuro de toda la parte de visualización, internacionalización del proyecto y casi la totalidad de las traducciones, vistas de “_contact us_” y “_about us_” y mejora del CSS de la parte de visualización.
 * **Gutiérrez Prieto, Gabriel**: "_Bot de Discord_" que avisaría sobre el inicio, final y recuento de las votaciones (por desgracia se decidió que no se implementaría por las dificultades que proponía, aunque parte de su desarrollo está en la rama developVisualizerGabo con sus commits e incrementos) "_gráfica de barras_" para mostrar el número de votos de las votaciones del sistema y "_gráfica circular_" de las votaciones en curso.
-* **Lopez, Thibaut**: Añadida la "_pregunta_" de la votación al ver sus datos, enlace a ‘_Google Maps_’ en Contact Us, formateo de la tabla en el "_pdf_", envio de "_email_" en el Contact Us, "_guardar imagen_" de la gráfica de VisualizerHome y la mayoría de "_traducciones_" al francés.
+* **Lopez, Thibaut**: Añadida la "_pregunta_" de la votación al ver sus datos, enlace a "_Google Maps_" en Contact Us, formateo de la tabla en el "_pdf_", envio de "_email_" en el Contact Us, "_guardar imagen_" de la gráfica de VisualizerHome y la mayoría de "_traducciones_" al francés.
 * **Soto Ponce, David**: "_Gráfica circular_" sobre una votación finalizada, "_tabla_" del número de votos de una votación en curso y "_volver_" (botón) en las diferentes vistas de visualización.
 
 #### Integración con otros equipos
@@ -56,7 +56,7 @@ La integración inicial del equipo pícaro estaba formada por dos equipos: visua
 Por otro lado, debido a motivos organizativos, el profesorado decidió que un equipo que no había encontrado con quién integrarse se uniese a la integración previa ya realizada por el equipo pícaro, dando finalmente el equipo actual: **decide-pícaro-autenticación**, **decide-pícaro-votación** y **decide-pícaro-visualización**. Esta integración sorpresa y de última hora nos cogió desprevenidos. Sin embargo, consideramos que la experiencia ha sido positiva, no habiendo existido ningún problema de comunicación ni en llegar a acuerdos. Esto también se aplica al equipo de votación. Todas las integraciones se han hecho de manera no presencial debido a la situación sanitaria actual.
 
 * **Autenticación**: La integración con el subsistema de autenticación ha sido la más compleja, ya que hubo que integrar la internacionalización en los 4 idiomas soportados por el sistema, añadirle las cookies del modo oscuro, así como hacer una vista inicial común acorde en estilo con ambos subsistemas y que implementase todos los botones necesarios para que cumpliese su función.
-* *Votación*: La integración con el subsistema de votación exigió hacer cambios en algunas de las gráficas de nuestro subsistema, sobre todo en aquellas que eran a tiempo real.
+* **Votación**: La integración con el subsistema de votación exigió hacer cambios en algunas de las gráficas de nuestro subsistema, sobre todo en aquellas que eran a tiempo real.
 
 ### 2. Descripción del sistema
 La aplicación se basa en el framework de Python, Django. Más concretamente en un proyecto existente llamado Decide. El grupo de Pícaro ha cogido este proyecto para añadirle más funcionalidades.
@@ -67,8 +67,10 @@ En este documento no entraremos en variables de entorno de los otros subgrupos d
 Incrementos añadidos al sistema:
 
 **Página de home añadida**: antes para poder realizar la visualización de las votaciones se debía poner una url donde se elegía la votación por id (ej: http://localhost:8000/visualizer/1, para la votación de id 1). Entonces se decidió añadir una página principal de visualización (http://localhost:8000/visualizer), donde aparecerán todas las votaciones del sistema y se podrá seleccionar una en concreto, para ver más detalles.
-Página about us: se ha añadido una página con los datos del equipo de visualización, tanto sus perfiles de GitHub.
-Página de contact us: se ha añadido una página donde se podrá ver información relevante del equipo. También se podrá mandar un correo al email del equipo de visualización.
+
+**Página about us**: se ha añadido una página con los datos del equipo de visualización, tanto sus perfiles de GitHub.
+
+**Página de contact us**: se ha añadido una página donde se podrá ver información relevante del equipo. También se podrá mandar un correo al email del equipo de visualización.
 
 **Gráficas**: se han añadido varios tipos de gráficas para representar información de manera visual, así siendo más fácil leer los datos de una votación. Se han implementado estas graficas:
 * Gráfica de barra para todas las votaciones: indica cuantos votos tiene cada votación.
@@ -77,11 +79,14 @@ Página de contact us: se ha añadido una página donde se podrá ver informaci�
 * Gráfica de barras: ayuda a la representación de los datos.
 
 **Bot de Telegram**: se ha implementado un bot de Telegram que notifica por un grupo los hitos más relevantes de una votación y también su resultado. Cuando un administrador le da a “Start” una votación, el bot notifica con “La votación <<Nombre de la votación>> ha comenzado”. Tiene una funcionalidad muy parecida para cuando las votaciones terminan. Luego, cuando se hace un recuento de los votos, de manera automática el bot notifica la votación con el número de votos de las opciones. El token del bot reside en las variables del sistema para que nadie pueda dar mal uso de este.
-Pódium: en la vista de una votación se ha implementado un podio, en el cual se muestran las 3 opciones más votadas y el número de votos de estas opciones.
+
+**Pódium**: en la vista de una votación se ha implementado un podio, en el cual se muestran las 3 opciones más votadas y el número de votos de estas opciones.
 
 **Internalización**: se ha añadido internalización a la página en distintos idiomas. Ahora se puede elegir entre: inglés, español, francés y alemán.
-Dark mode: se ha integrado un modo oscuro para las páginas de visualización. Este tiene cookies que permiten guardar este estado, haciendo que no haga falta cambiarlo nueva-mente durante la navegación.
-**Exportaciones**: para que cada usuario pueda tener la información en cualquier momento, se ha facilitado la funcionalidad para exportar la información. Se realizan exportaciones PDF de toda la información de la votación (tabla con votos, gráficas) y también se pueden exportar individualmente las gráficas a PNG
+
+**Dark mode**: se ha integrado un modo oscuro para las páginas de visualización. Este tiene cookies que permiten guardar este estado, haciendo que no haga falta cambiarlo nueva-mente durante la navegación.
+
+**Exportaciones**: para que cada usuario pueda tener la información en cualquier momento, se ha facilitado la funcionalidad para exportar la información. Se realizan exportaciones PDF de toda la información de la votación (tabla con votos, gráficas) y también se pueden exportar individualmente las gráficas a PNG.
 
 **Mejora del css**: se han realizado mejoras sustanciales al css de las páginas de visualización, con la intención de que las páginas sean más atractivas.
 
