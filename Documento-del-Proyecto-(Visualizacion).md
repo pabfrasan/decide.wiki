@@ -235,23 +235,30 @@ Los indicadores de calidad que se han usado en el proyecto son:
 
 ### 8. Gestión de liberaciones, despliegue y entregas
 #### Gestión de liberaciones
-Solo se ha realizado una única liberación que sustituye la versión final del proyecto. En ella, todos los incrementos de todos los subgrupos funcionan perfectamente en armonía en una única rama (master) y no existe ningún fallo. Tras esta liberación no se realizarán más puesto que el proyecto ya habrá acabado. 
+Solo se ha realizado una única liberación que supone la versión final del proyecto. En ella, todos los incrementos de todos los subgrupos funcionan perfectamente en armonía en una única rama (master) y no existe ningún fallo. Tras esta liberación no se realizarán más puesto que el proyecto ya habrá acabado.
+
 Además de esta liberación se pueden encontrar otras dos anteriores a la intervención de decide-pícaro en el sistema. Estas provienen por tanto del sistema original que se puede encontrar en el repositorio https://github.com/EGCETSII/decide.git.
+
+El tipo de licencia que se ha elegido es AGPL-3.0 License, que es una licencia copyleft que ya poseía la plataforma original. Por lo tanto, por las especificaciones de este tipo de licencia y el hecho de que nuestro sistema tenga como base esa plataforma, es necesario que nuestro sistema también la posea. Para más datos acerca de AGPL-3.0, toda la información necesaria se encuentra en https://github.com/pabfrasan/decide/blob/master/LICENSE.
+
 #### Gestión de despliegue 
-Para que cada desarrollador pueda desplegar en local el sistema han seguido las instrucciones de instalación y usado las herramientas descritas en https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide. Al ser estas directivas aportadas por el profesorado de la asignatura de EGC, no se entrarán en detalles acerca del despliegue local. 
+Para que cada desarrollador pueda desplegar en local el sistema han seguido las instrucciones de instalación y usado las herramientas descritas en https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide. Esto puede verse en la sección 4.
 
-Respecto al despliegue en remoto se ha usado la plataforma Heroku. Para ello añadimos los siguiente en los ficheros del repositorio correspondiente: 
-* requirements.txt: “django-heroku” 
-* .travis.yml: se modificó el apartado de “script” y “deploy”. 
-* travis_local_settings.py: archivo creado para poder utilizar Travis. 
+Respecto al despliegue en remoto del sistema, este está configurado para ser desplegado de 3 formas distintas si es requerido: mediante contenedores, máquinas virtuales y PaaS. Más concretamente, usaremos Docker, Vagrant y Heroku respectivamente. La configuración, las modificaciones a aplicar y las instalaciones a realizar se definieron en clase de prácticas y se pueden encontrar en la Wiki de la asignatura: https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_Contenedores, https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_M%C3%A1quinas_virtuales, https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_PaaS.
 
-Estos cambios además de permitir el despliegue de Heroku permiten el uso de la plataforma Travis, que agiliza el despliegue de la rama master en Heroku y lanza tests y análisis del código de forma automática. 
-
-Todos estos cambios pueden verse en sus archivos correspondiente en el repositorio de decide-pícaro.  
+Sin embargo, para el despliegue continuo se ha utilizado únicamente Heroku y se han seguido nuevamente las instrucciones aportadas por los profesores disponibles en la Wiki en la URL https://1984.lsi.us.es/wiki-egc/index.php/Integraci%C3%B3n_Continua_y_Despliegue_Continuo. Para más información, el uso de Heroku se encuentra más desarrollado en la sección 7.
+ 
 #### Gestión de entregas
-La única entrega que se ha realizado fue al final del Milestone 3 cuya fecha se fijó al inicio del proyecto. En esta entrega se encuentra la última versión el sistema junto a la documentación generada por cada uno de los subgrupos de decide-pícaro. 
+Se han realizado 2 entregas correspondientes al Milestones M1 el día 30 de octubre de 2020 y al Milestones M3 el día 18 de enero de 2021. En el primero se entregó el Acta fundacional del proyecto y un vídeo en el que muestre cómo se han hecho las prácticas 1 y 2, y por lo tanto, el proyecto Decide está desplegado y pasa las distintas pruebas que se han visto en prácticas. En el segundo, se entregó el diario del equipo, la documentación del proyecto, el código del sistema y un vídeo que muestra los cambios ha hecho el equipo al proyecto y cómo se ha integrado con el resto de los miembros del proyecto. 
+
+Además, se podrá realizar una nueva entrega correspondiente al Milestones M4 si así lo requiere el equipo. Para más información sobre este Milestones y los otros dos mencionados antes, véase https://1984.lsi.us.es/wiki-egc/index.php/Proyecto_-_20/21.
+
+Respecto al nombrado de los entregables y sus elementos, cada entregable recibe el nombre del Milestones al que corresponde de la forma MX, y los archivos reciben los nombres que se les ha dado anteriormente en esta sección.
+
+
 ### 9. Ejercicio de propuesta de cambio
 FALTA
+
 ### 10. Conclusiones y trabajo futuro
 Tras la finalización del proyecto, el equipo de pícaro-visualización considera que no han sido sencillas las gestiones necesarias para la correcta realización del proyecto respecto al conjunto de grupos implicados. Los principales puntos de mejora son:
 
