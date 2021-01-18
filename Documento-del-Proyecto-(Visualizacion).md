@@ -37,6 +37,8 @@ Para dejar constancia del trabajo realizado en este proyecto por parte de cada u
 
 Para aportar evidencias sobre el número de horas que cada miembro del equipo ha dedicado en el proyecto se ha utilizado la herramienta Clockify, herramienta de seguimiento del tiempo para contabilizar la duración que ha tenido la realización de cada una de las tareas implementadas. Para mayor claridad de estos datos, se hizo uso de un espacio de trabajo (workspace) privado del equipo y se establecieron diferentes tareas (task).
 
+![](https://github.com/pabfrasan/decide/blob/master/resources/Horas.png "")
+
 Para aportar evidencias sobre el número de commits y líneas de código (LoC en la tabla, del inglés “Lines of Code”) se ha seguido la recomendación del profesor de prácticas, José A. Galindo, y hemos utilizado la herramienta ‘git-fame’. La instalación y uso de esta herramienta fue realizada por parte del miembro del equipo David Soto Ponce. Para ello se siguieron las instrucciones expuestas en el repositorio de GitHub del siguiente enlace: [git-fame](https://github.com/casperdcl/git-fame)
 
 Para aportar evidencias sobre el número de issues y tests realizados por cada uno de los miembros del equipo, se ha hecho un seguimiento manual a través de la herramienta GitHub. En el caso de los test, hemos realizado un seguimiento de los commits en los que se han hecho dichos tests, mientras que en las issues hemos obtenido la información del tablero de issues de GitHub. Respecto a las issues, el primer valor representa el número de issues en la que el miembro del equipo es autor, mientras que el segundo valor representa el número de issues que le han asignado.
